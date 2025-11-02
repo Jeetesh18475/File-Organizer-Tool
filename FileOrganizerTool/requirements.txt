@@ -1,0 +1,23 @@
+# ============================================
+# File Organizer Tool v1.0 - Complete Modules
+# ============================================
+# Contains both Standard Library and External Modules
+# Install external ones using:
+#     pip install -r requirements.txt
+# ============================================
+
+# ---------- Standard Python Libraries ----------
+os                 # For directory and file handling
+shutil             # For moving files to folders
+pathlib            # For cross-platform path operations
+sys                # For system-related functions
+time               # For timing and sleep operations
+datetime           # For timestamps and date formatting
+collections        # For Counter / defaultdict
+logging            # For logging info, warnings, errors
+typing             # For type hints
+
+# ---------- External Libraries (Install via pip) ----------
+tqdm==4.66.1        # For progress bar while organizing files
+colorama==0.4.6     # For colored terminal output
+humanize==4.9.0     # For human-readable file sizes and durations
